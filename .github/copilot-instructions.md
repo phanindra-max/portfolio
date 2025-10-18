@@ -1,0 +1,15 @@
+# Copilot Instructions
+- **Site Scope**: This repo is a static Bootstrap 2 portfolio template. All pages (`index.html`, `contact.html`, `work.html`) ship pre-built; there is no build pipeline or package manager.
+- **Editing Workflow**: Modify HTML/CSS directly and refresh a browser. Keep Bootstrap CDN links intact and avoid introducing tooling unless asked.
+- **Layout System**: The markup relies on Bootstrap 2 grid classes (`span2`, `span10`, `span6`, `span12`). When adding sections, stay within the 12-column span system and reuse existing class patterns.
+- **Global Includes**: Each page repeats the same `<head>`, header nav, and footer markup. When updating navigation, social links, or favicons, touch every page to keep them in sync.
+- **Typography & Styles**: Baseline styles live in `assets/css/main.css`; responsive tweaks are in `assets/css/responsive.css`. Adjust desktop rules in `main.css` and mirror breakpoints in `responsive.css` when necessary.
+- **Assets**: Images reside under `assets/img/`. Replace the placeholder hero/work imagery with matching aspect ratios to preserve layout. Update `alt` text to match content edits.
+- **Scripts**: `assets/js/modernizr.js` is the only script. Do not introduce additional JS unless explicitly requested; prefer CSS-only solutions for interactivity where feasible.
+- **Content Tokens**: All caps placeholders (`NAME`, `Write your description here.`, social URLs) are meant to be replaced with real content. Check every page for duplicates before concluding a content pass.
+- **Portfolio Grid**: New work tiles on `index.html` live inside the `ul id="projects"` list (each `li.item-project`). Duplicate an existing `<li>` block and adjust the target page or image.
+- **Single Work Page**: `work.html` mirrors the same header/footer and includes a project summary plus stacked images. Keep descriptive text in the left column (`span6`) and supporting media in right/secondary rows.
+- **Responsive Behaviour**: Breakpoints cover widths 980+, 768–979, 481–767, ≤480, and ≤320. When adding new classes, ensure they degrade gracefully across these ranges.
+- **Fonts & Colors**: Google Fonts (`Montserrat`, `Open Sans`) are declared in every page. If you swap fonts, update `<head>` links everywhere and review typography rules in `main.css`.
+- **Accessibility**: Maintain semantic headings and replace `<h7>` tags with valid semantics only if the user asks; the current markup uses `h7` for styling though it is non-standard.
+- **Testing**: Manual browser preview is the primary verification step. Validate on mobile widths or use dev tools to confirm responsive CSS still applies.
